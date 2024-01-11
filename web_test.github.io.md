@@ -14,4 +14,4 @@
 > [!NOTE]  
 >GitHub Pages will host your website, and you can access it through the specified URL mentioned above.
 
-[Example Website](https://github.com/[robot-eng/web_test.github.io](https://github.com/robot-eng/web_test.github.io))
+[Example Website](https://github.com/robot-eng/web_test.github.io)
