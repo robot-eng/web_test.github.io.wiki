@@ -1,5 +1,5 @@
 # Basic Website in Training
-## By use ${\textsf{\color{red}HTML}}$ ${\textsf{\color{blue}CSS}}$ and ${\textsf{\color{yellow}JavaScript}}$ in making a website page and have GitHub is hosting our model website
+## By use ${\textsf{\color{orange}HTML}}$ ${\textsf{\color{blue}CSS}}$ and ${\textsf{\color{yellow}JavaScript}}$ in making a website page and have GitHub is hosting our model website
 #### 
 **If you want to host a static website using the domain ``"username.github.io"`` on GitHub Pages:**
 
